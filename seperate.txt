@@ -1,0 +1,14 @@
+For the doctor structure a tree is the most appropriate data structure for several reasons.
+It is modeled in a hierarchy which is very similar to how hospitals are. 
+There is a chain of command with doctors reporting to their superiors which would be
+difficult to imitate without a tree data structure. The root of the tree would be the 
+head doctor of the facility with children in the tree being doctors below him
+who would answer to him directly.
+A software engineer might use preorder when you need to process a parent before doings it children. For example when you
+if you wanted to add a new doctor to your tree who is bringing in his assistants he would be added first.
+From my research you would use a inorder when traversing nodes in a BST.
+Postorder would be used when you want to add the children nodes before adding the parent node.
+If you had to assistant doctors come into you job but they didn't have a person to report to yet 
+you could use postorder to add them then there parent later.
+Heaps are good at emulating emergency room intake because you can assign a number to increase the priority of a patient
+this allows for people who are in critical need of help to recieve it first.
